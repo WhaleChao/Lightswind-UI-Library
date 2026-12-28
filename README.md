@@ -45,7 +45,7 @@ npx lightswind@latest init
 | Free components (MIT) | <!--stat:freeComponents-->210+<!--/stat--> | [lightswind.com/components](https://lightswind.com/components) |
 | Pro components | <!--stat:proComponents-->130+<!--/stat--> | [lightswind.com/components](https://lightswind.com/components) |
 | Production blocks (animated + professional) | <!--stat:blocks-->550+<!--/stat--> | [lightswind.com/blocks](https://lightswind.com/blocks) |
-| Full-stack SaaS templates | <!--stat:templates-->10<!--/stat--> | [lightswind.com/templates](https://lightswind.com/templates) |
+| Full-stack SaaS templates | <!--stat:templates-->11<!--/stat--> | [lightswind.com/templates](https://lightswind.com/templates) |
 
 <br/>
 
